@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Smartroadoman" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sro_primary</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/sro_accent</item>
+        <item name="android:statusBarColor">@color/sro_primary_dark</item>
+        <item name="android:navigationBarColor">@color/sro_primary_dark</item>
+        <item name="android:windowBackground">@color/sro_bg</item>
+        <item name="android:textColor">@color/sro_text</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="Theme.Smartroadoman" parent="Base.Theme.Smartroadoman" />
+
+</resources>

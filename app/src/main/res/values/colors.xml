@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sro_primary">#0F4C81</color>
+    <color name="sro_primary_dark">#0B3A63</color>
+    <color name="sro_accent">#00A6A6</color>
+
+    <color name="sro_bg">#F5F7FB</color>
+    <color name="sro_card">#FFFFFF</color>
+
+    <color name="sro_text">#0F172A</color>
+    <color name="sro_muted">#64748B</color>
+
+    <color name="sro_danger">#D92D20</color>
+    <color name="sro_success">#039855</color>
+</resources>
